@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Search · Shadow Cartography</title>
+  <meta name="description" content="Shadow Cartography — an organized, source‑rich index of conspiracies, mysteries, and overlaps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.svg">
+</head>
+<body>
+<header class="sc-header">
+  <a class="brand" href="index.html">
+    <img src="assets/img/logo.svg" alt="Shadow Cartography" class="logo"/>
+    <span class="wordmark">Shadow Cartography</span>
+  </a>
+  <nav class="nav">
+    <a href="library.html">Library</a>
+    <a href="overlaps.html">Overlaps</a>
+    <a href="search.html">Search</a>
+  </nav>
+</header>
+<main class="sc-main">
+
+<section class="page-head">
+  <h1>Search</h1>
+  <p class="muted">Type anything — topics, places, years, tags. Click a result to open its source.</p>
+  <input id="searchBox" class="input xl" placeholder="Roswell • Media, PA • Operation Paperclip • 1967 • 'orb'…" />
+</section>
+<section id="searchResults" class="results"></section>
+<script type="module" src="assets/js/search.js"></script>
+
+</main>
+<footer class="sc-footer">
+  <div class="footer-inner">
+    <span>© Shadow Cartography</span>
+    <span class="sep">•</span>
+    <span>Design language: Harper × Wyman inspired</span>
+  </div>
+</footer>
+<script src="assets/js/app.js" type="module"></script>
+</body>
+</html>
